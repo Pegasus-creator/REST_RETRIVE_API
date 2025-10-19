@@ -1,0 +1,49 @@
+body{
+    margin-top: 10em;
+    text-align: center;
+}
+
+
+button{
+    border-color: white;
+    padding: 1em;
+    border-radius: 1em;
+    color: white;
+    width: 10em;
+    height: 5em;
+    display: block;
+    margin: 0 auto;
+}
+
+#noAuth {
+    background-color: rgb(103, 169, 255);
+}
+
+#basicAuth{
+    background-color: rgb(107, 172, 11);
+}
+
+#apiKey{
+    background-color: rgb(194, 197, 6);
+}
+
+#bearerToken {
+    background-color: rgb(245, 106, 106);
+}
+
+/* .response-area {
+    border: 3px solid black;
+    width: 30em;
+    height: 5em;
+    display: block;
+    margin: 0 auto;
+    
+    padding: 2em;
+} */
+
+
+    .response-area {
+      margin-top: 20px;
+      background-color: white;
+      padding: 20px;
+    }
